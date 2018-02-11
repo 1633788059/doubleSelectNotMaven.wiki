@@ -1,0 +1,3 @@
+Welcome to the doubleSelectNotMaven wiki!
+doubleSelect非maven版 项目名称为doubleSelect
+需自己创建项目，然后将所需要的文件导入到项目中就可以使用
